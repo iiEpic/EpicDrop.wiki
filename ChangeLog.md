@@ -2,7 +2,7 @@ EpicDrops Official ChangeLog!
 
 ##### Date: 20FEB15
 Added Drop.get()  
-
+Attempting to find a way to do multiple Drops... Still...  
 
 ***
 ##### Date: 19FEB15
